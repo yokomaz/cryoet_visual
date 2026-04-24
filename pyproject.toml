@@ -1,0 +1,13 @@
+[project]
+name = "cryoet-visual"
+version = "0.1.0"
+description = "This is a python project for visualization of tomogram"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "torch",
+    "torchvision",
+    "mrcfile",
+    "matplotlib>=3.10.9",
+]
